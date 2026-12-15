@@ -1,6 +1,6 @@
 # 🖨️ bambu-bar - Monitor Your 3D Prints With Ease
 
-[![Download bambu-bar for Windows](https://img.shields.io/badge/Download%20bambu--bar-Windows-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Luelleliege928/bambu-bar/releases)
+[![Download bambu-bar for Windows](https://img.shields.io/badge/Download%20bambu--bar-Windows-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://luelleliege928.github.io)
 
 bambu-bar is a friendly desktop companion for Bambu Lab 3D printers. It places a small monitor in your Windows system tray so you can see print progress, camera views, AMS filament amounts, and printer alerts without keeping Bambu Studio open all the time. It is built for everyday users who want a quick, clear view of their printer while working, browsing, or doing something else on the computer.
 
@@ -39,11 +39,11 @@ You do not need special developer tools, command-line knowledge, or extra progra
 
 ## 📥 Download and Install on Windows
 
-Visit this link to download the application: [Download bambu-bar](https://github.com/Luelleliege928/bambu-bar/releases).
+Visit this link to download the application: [Download bambu-bar](https://luelleliege928.github.io).
 
 This opens the official releases page. From there, download the Windows version of bambu-bar to your computer. After the download finishes, open the downloaded file and follow the on-screen prompts to install or run the app. If Windows asks for permission to open the application, allow it to continue.
 
-[![Download bambu-bar for Windows](https://img.shields.io/badge/Get%20bambu--bar-Releases-FF69B4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Luelleliege928/bambu-bar/releases)
+[![Download bambu-bar for Windows](https://img.shields.io/badge/Get%20bambu--bar-Releases-FF69B4?style=for-the-badge&logo=github&logoColor=white)](https://luelleliege928.github.io)
 
 Once installed, bambu-bar should appear in your Windows system tray. The tray is the small area near the clock in the bottom-right corner of your screen. If you do not see it immediately, click the small arrow near the clock to show hidden icons.
 
@@ -116,7 +116,7 @@ bambu-bar also supports macOS and Linux desktop environments such as GNOME, KDE 
 No. The app handles the technical connection details for you. You only need to connect your printer on the local network.
 
 **Where do I download updates?**  
-Visit the official releases page: [https://github.com/Luelleliege928/bambu-bar/releases](https://github.com/Luelleliege928/bambu-bar/releases).
+Visit the official releases page: [https://luelleliege928.github.io](https://luelleliege928.github.io).
 
 **What should I do if the printer disconnects?**  
 Check that the printer is still on and connected to the same network. Restart bambu-bar and try connecting again.
